@@ -1,0 +1,4 @@
+assets/
+
+assets/**/thumbs.db
+*.log
